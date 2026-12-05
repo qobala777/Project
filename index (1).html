@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Worksy | One place for every task, project, and goal</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@400;500;600;700&family=Wix+Madefor+Text:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind: ONE breakpoint only -> xs: = min-width 500px -->
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        screens: { xs: "500px" },
+        extend: {
+          colors: {
+            ink: "#2b2b2b",
+            plum: "#3f3359",
+            "plum-deep": "#3b2f5e",
+            lav: "#ece8fb",
+            "lav-2": "#d0c8f8",
+            mist: "#f1effa",
+            violet: "#9b87f5",
+            charcoal: "#2e2e2e"
+          }
+        }
+      }
+    };
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="sticky top-0 z-50 bg-white shadow-[0_1px_4px_rgba(0,0,0,.12)]">
+    <div class="max-w-[1440px] mx-auto h-16 xs:h-[67px] px-4 flex items-center justify-between">
+      <div class="flex items-center gap-4 xs:gap-5">
+        <a href="#top" class="flex items-center gap-2.5" aria-label="Worksy home">
+          <svg width="31" height="31" viewBox="0 0 31 31" aria-hidden="true">
+            <rect x="0" y="0" width="17" height="31" rx="8.5" fill="#9b87f5" />
+            <rect x="10" y="0" width="21" height="31" rx="9" fill="#3f3359" />
+            <rect x="10" y="0" width="7" height="31" fill="#9b87f5" opacity="0" />
+          </svg>
+          <span class="font-semibold text-[17px]">Worksy</span>
+        </a>
+        <nav class="hidden xs:flex items-center gap-6 ml-1">
+          <a href="#top" class="nav-link active">Home</a>
+          <a href="#features" class="nav-link">Features</a>
+          <a href="#reviews" class="nav-link">Reviews</a>
+          <a href="#footer" class="nav-link">Contact</a>
+          <a href="#blog" class="nav-link">Blog</a>
+        </nav>
+      </div>
+
+      <div class="flex items-center gap-3 xs:gap-5">
+        <a href="#" class="hidden xs:flex items-center gap-2.5 text-[15px]">
+          <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
+            <circle cx="13" cy="13" r="13" fill="#3f3359" />
+            <circle cx="13" cy="10.5" r="4" fill="#d9d2f5" />
+            <path d="M5.5 21c1.4-3.6 4.2-5 7.5-5s6.1 1.4 7.5 5a12 12 0 0 1-15 0Z" fill="#d9d2f5" />
+          </svg>
+          Log In
+        </a>
+        <a href="#" class="bg-ink text-white text-[14px] rounded-full px-[15px] py-[11px] leading-none">Get Started</a>
+        <button id="menu-btn" class="xs:hidden p-1" aria-label="Open menu" aria-expanded="false">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2b2b2b" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- mobile menu (below 500px only) -->
+    <nav id="mobile-menu" class="hidden xs:hidden border-t border-black/10 bg-white px-4 py-3 flex-col gap-3 text-[16px]">
+      <a href="#top" class="py-1 underline underline-offset-4">Home</a>
+      <a href="#features" class="py-1">Features</a>
+      <a href="#reviews" class="py-1">Reviews</a>
+      <a href="#footer" class="py-1">Contact</a>
+      <a href="#blog" class="py-1">Blog</a>
+      <a href="#" class="py-1">Log In</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ================= HERO ================= -->
+    <section class="bg-lav pt-14 xs:pt-[100px] pb-14 xs:pb-[96px]">
+      <div class="max-w-[1344px] mx-auto px-4 xs:px-6">
+        <h1 class="display h-hero text-plum-deep text-center max-w-[700px] mx-auto">
+          One place for <em>every</em> task, project, and goal.
+        </h1>
+        <p class="text-center max-w-[700px] mx-auto mt-8 xs:mt-9 text-[16px] xs:text-[18px] leading-[1.35] text-[#2f2a4a]">
+          Worksy helps your team plan, track, and collaborate on tasks, projects, and goals—all in one organized workspace.
+        </p>
+        <div class="mt-8 flex flex-wrap items-center justify-center gap-3 xs:gap-[21px]">
+          <a href="#" class="bg-plum text-white rounded-full px-4 py-[14px] text-[17px] leading-none">Get Started</a>
+          <a href="#features" class="border border-plum text-[#2f2a4a] rounded-full px-4 py-[14px] text-[17px] leading-none">Check Out The Features!</a>
+        </div>
+
+        <div class="mt-12 xs:mt-12 grid grid-cols-1 xs:grid-cols-2 gap-3">
+          <div class="photo photo-a hero-photo rounded-[28px]"></div>
+          <div class="photo photo-b hero-photo rounded-[28px]"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TRUSTED BY ================= -->
+    <section class="bg-white py-12 xs:py-[72px]">
+      <div class="max-w-[1344px] mx-auto px-4 xs:px-6 flex flex-col xs:flex-row xs:items-center gap-6 xs:gap-10">
+        <p class="text-[18px] font-medium shrink-0 xs:w-[300px]">Trusted by Leading Teams</p>
+        <div class="fade-x overflow-hidden flex-1">
+          <div class="marquee-track" id="logo-track">
+            <!-- one set; JS duplicates it for a seamless loop -->
+            <div class="flex items-center shrink-0" data-set>
+              <div class="logo-item flex items-center gap-1.5 mx-[46px]">
+                <svg width="26" height="26" viewBox="0 0 26 26"><path d="M13 2 7 8l6 3 6-3-6-6Zm-6 9 6 3 6-3 3 4-9 4.5L4 15l3-4Zm-3 6.5L13 22l9-4.5" fill="#111"/></svg>
+                <span class="font-semibold text-[22px] tracking-tight">forge</span>
+              </div>
+              <div class="logo-item flex items-center gap-1.5 mx-[46px]">
+                <svg width="22" height="22" viewBox="0 0 22 22" fill="#111"><rect x="0" y="0" width="6" height="6"/><rect x="8" y="0" width="6" height="6"/><rect x="16" y="0" width="6" height="6"/><rect x="0" y="8" width="6" height="6"/><rect x="8" y="8" width="6" height="6"/><rect x="16" y="8" width="6" height="6"/><rect x="0" y="16" width="6" height="6"/><rect x="8" y="16" width="6" height="6"/><rect x="16" y="16" width="6" height="6"/></svg>
+                <span class="font-bold text-[17px] tracking-tight">mosaic</span>
+              </div>
+              <div class="logo-item flex items-center gap-1 mx-[46px]">
+                <svg width="22" height="26" viewBox="0 0 22 26"><path d="M2 2l12 11L2 24h6l12-11L8 2H2Z" fill="#111"/></svg>
+                <span class="font-semibold text-[18px] tracking-tight">venture</span>
+              </div>
+              <div class="logo-item flex items-center gap-1.5 mx-[46px]">
+                <svg width="26" height="26" viewBox="0 0 26 26"><path d="M13 2 7 8l6 3 6-3-6-6Zm-6 9 6 3 6-3 3 4-9 4.5L4 15l3-4Zm-3 6.5L13 22l9-4.5" fill="#111"/></svg>
+                <span class="font-semibold text-[22px] tracking-tight">forge</span>
+              </div>
+              <div class="logo-item flex items-center gap-1.5 mx-[46px]">
+                <svg width="22" height="22" viewBox="0 0 22 22" fill="#111"><rect x="0" y="0" width="6" height="6"/><rect x="8" y="0" width="6" height="6"/><rect x="16" y="0" width="6" height="6"/><rect x="0" y="8" width="6" height="6"/><rect x="8" y="8" width="6" height="6"/><rect x="16" y="8" width="6" height="6"/><rect x="0" y="16" width="6" height="6"/><rect x="8" y="16" width="6" height="6"/><rect x="16" y="16" width="6" height="6"/></svg>
+                <span class="font-bold text-[17px] tracking-tight">mosaic</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FEATURES INTRO ================= -->
+    <section id="features" class="pb-10 xs:pb-[60px]">
+      <div class="max-w-[1344px] mx-auto px-4 xs:px-6">
+        <h2 class="display h-sec max-w-[760px] text-ink">
+          Built to Help Your Team <em>Do More</em>, With <em>Less Effort</em>
+        </h2>
+
+        <div class="mt-10 xs:mt-12 grid grid-cols-1 xs:grid-cols-3 gap-3">
+          <article class="border border-[#e9e6f2] rounded-[28px] p-6 min-h-[200px] xs:min-h-[218px] flex flex-col justify-between">
+            <svg width="31" height="31" viewBox="0 0 31 31" aria-hidden="true"><circle cx="15.5" cy="15.5" r="15.5" fill="#3f3359"/><path d="M9.5 16l4 4 8-8.5" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <div class="mt-10">
+              <h3 class="text-[18px] font-medium">Plan Smarter</h3>
+              <p class="mt-2 text-[15px] leading-[1.65] text-[#2f2a4a]">Build structured workflows, set priorities, and manage timelines with clarity.</p>
+            </div>
+          </article>
+          <article class="border border-[#e9e6f2] rounded-[28px] p-6 min-h-[200px] xs:min-h-[218px] flex flex-col justify-between">
+            <svg width="31" height="31" viewBox="0 0 31 31" aria-hidden="true"><circle cx="15.5" cy="15.5" r="15.5" fill="#3f3359"/><path d="M9.5 16l4 4 8-8.5" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <div class="mt-10">
+              <h3 class="text-[18px] font-medium">Collaborate Seamlessly</h3>
+              <p class="mt-2 text-[15px] leading-[1.65] text-[#2f2a4a]">Keep everyone aligned with comments, notifications, and real-time updates.</p>
+            </div>
+          </article>
+          <article class="border border-[#e9e6f2] rounded-[28px] p-6 min-h-[200px] xs:min-h-[218px] flex flex-col justify-between">
+            <svg width="31" height="31" viewBox="0 0 31 31" aria-hidden="true"><circle cx="15.5" cy="15.5" r="15.5" fill="#3f3359"/><path d="M9.5 16l4 4 8-8.5" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <div class="mt-10">
+              <h3 class="text-[18px] font-medium">Track Progress Instantly</h3>
+              <p class="mt-2 text-[15px] leading-[1.65] text-[#2f2a4a]">Visual dashboards and timelines make progress visible at every stage.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SEE YOUR WORK ================= -->
+    <section class="pt-10 xs:pt-[70px] pb-16 xs:pb-[90px]">
+      <div class="max-w-[1344px] mx-auto px-4 xs:px-6">
+        <div class="text-center">
+          <h2 class="display h-sec">See your team’s work <em>clearly</em>.</h2>
+          <p class="mt-6 max-w-[820px] mx-auto text-[16px] xs:text-[18px] leading-[1.6]">
+            Switch between Kanban, list, or calendar views—whatever fits your workflow best. With Worksy, managing work feels intuitive.
+          </p>
+        </div>
+
+        <!-- Row 1 -->
+        <div class="mt-12 xs:mt-[50px] grid grid-cols-1 xs:grid-cols-[2.08fr_1fr] gap-3">
+          <!-- Dark card with list mockup -->
+          <article class="bg-plum text-white rounded-[40px] overflow-hidden pt-10 xs:pt-12 px-5 xs:px-8 text-center flex flex-col h-[560px] xs:h-[640px]">
+            <h3 class="display h-card max-w-[520px] mx-auto">See your team’s work <em>come to life.</em></h3>
+            <p class="mt-5 max-w-[640px] mx-auto text-[15px] xs:text-[16px] leading-[1.6]">
+              Switch between list, board, or calendar views to manage projects your way. Worksy gives you the visibility and flexibility to keep every task moving forward.
+            </p>
+            <div class="mt-6">
+              <a href="#" class="inline-block bg-[#f4f1ff] text-plum rounded-full px-[15px] py-[15px] text-[16px] leading-none">Explore Features</a>
+            </div>
+
+            <div class="mock mt-10 xs:mt-12 rounded-t-xl text-left grid grid-cols-1 xs:grid-cols-[200px_1fr] flex-1">
+              <aside class="hidden xs:block p-6">
+                <p class="text-[10px] font-medium mb-4">Worksy</p>
+                <div class="flex flex-col gap-1.5">
+                  <div class="mock-nav-item"><span class="mock-ico"></span>Home</div>
+                  <div class="mock-nav-item"><span class="mock-ico"></span>My Tasks</div>
+                  <div class="mock-nav-item on"><span class="mock-ico" style="background:#222"></span>Projects</div>
+                  <div class="mock-nav-item"><span class="mock-ico"></span>Calendar</div>
+                  <div class="mock-nav-item"><span class="mock-ico"></span>Reports</div>
+                  <div class="mock-nav-item"><span class="mock-ico" style="border-radius:50%"></span>Settings</div>
+                </div>
+              </aside>
+              <div class="p-4 xs:p-0 xs:pr-4 xs:pt-4">
+                <div class="flex items-center justify-between gap-3 mb-3">
+                  <div class="flex items-center gap-2 text-[10px] font-semibold"><span class="mock-ico" style="width:9px;height:9px;background:#222"></span>Worksy</div>
+                  <div class="hidden xs:flex flex-1 max-w-[170px] mock-pill text-[#888] font-normal">Search</div>
+                  <div class="flex items-center gap-2">
+                    <span class="mock-pill">+ New Task</span>
+                    <span class="mock-pill">&#128276;&#xFE0E;</span>
+                    <span class="avatar d"></span>
+                  </div>
+                </div>
+                <div class="border-t border-[#e6e5ea] pt-3">
+                  <h4 class="text-[20px] font-semibold tracking-tight">Project Overview</h4>
+                  <p class="text-[9px] text-[#666] mt-1">Manage your project tasks and timelines effectively.</p>
+                  <div class="flex gap-5 text-[9px] font-semibold text-[#5a4a9a] mt-4 pb-2 border-b border-[#e6e5ea]">
+                    <span class="text-[#222] border-b-2 border-[#222] pb-2 -mb-[9px]">List</span><span>Board</span><span>Calendar</span>
+                  </div>
+                  <div class="flex items-center justify-between text-[9px] font-medium mt-4">
+                    <span>Project Progress</span><span>60%</span>
+                  </div>
+                  <div class="h-[5px] rounded-full bg-[#d7d4e4] mt-2"><div class="h-full w-[60%] rounded-full bg-plum"></div></div>
+                  <h5 class="text-[13px] font-semibold mt-6 mb-2">Tasks</h5>
+                  <table class="mock-table">
+                    <thead><tr><th>Task</th><th>Assignee</th><th>Due Date</th><th>Tags</th><th>Status</th></tr></thead>
+                    <tbody>
+                      <tr><td>Design Mockups</td><td><span class="avatar" style="display:block"></span></td><td class="muted">2024-03-15</td><td><span class="tag">Design</span></td><td>false</td></tr>
+                      <tr><td>User Research</td><td><span class="avatar b" style="display:block"></span></td><td class="muted">2024-03-20</td><td><span class="tag">Research</span></td><td>true</td></tr>
+                      <tr><td>Prototype Development</td><td><span class="avatar c" style="display:block"></span></td><td class="muted">2024-03-25</td><td><span class="tag">Development</span></td><td>false</td></tr>
+                      <tr><td>Usability Testing</td><td><span class="avatar d" style="display:block"></span></td><td class="muted">2024-04-02</td><td><span class="tag">Testing</span></td><td>false</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Light purple card -->
+          <article class="bg-lav-2 rounded-[40px] p-7 xs:p-9 flex flex-col justify-between min-h-[380px] xs:min-h-0 xs:h-[640px]">
+            <h3 class="display h-card text-ink">Work your way, <em>without the busywork.</em></h3>
+            <div>
+              <p class="text-[16px] xs:text-[17px] leading-[1.25] text-ink">
+                Customize tasks, timelines, and team views to match how you operate. Worksy makes it effortless to keep projects on track—no learning curve, just clarity.
+              </p>
+              <a href="#" class="inline-block mt-6 bg-plum text-white rounded-full px-[15px] py-[15px] text-[16px] leading-none">Get Started</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Row 2: calendar -->
+        <article class="mt-12 xs:mt-12 bg-plum text-white rounded-[40px] overflow-hidden grid grid-cols-1 xs:grid-cols-[0.95fr_1.05fr] xs:min-h-[394px]">
+          <div class="p-8 xs:p-12 flex flex-col justify-center">
+            <h3 class="display h-card">Stay <em>on track</em> with Calendar View</h3>
+            <p class="mt-5 max-w-[580px] text-[15px] xs:text-[17px] leading-[1.55]">
+              Visualize your tasks, deadlines, and priorities in a clean, flexible calendar. Switch between day, week, and month views to plan and manage your time with confidence.
+            </p>
+            <div class="mt-6">
+              <a href="#" class="inline-block bg-[#f4f1ff] text-plum rounded-full px-[15px] py-[15px] text-[16px] leading-none">Explore Features</a>
+            </div>
+          </div>
+
+          <div class="px-5 xs:px-0 xs:pt-12 flex">
+            <div class="mock w-full rounded-t-2xl xs:rounded-tr-none xs:rounded-br-[40px] xs:rounded-tl-xl p-5 xs:p-6 text-left min-h-[300px]">
+              <div class="flex items-center gap-3 text-[8px] font-medium">
+                <span class="font-semibold">&#9679; Worksy</span>
+                <span class="hidden xs:inline">My Work</span><span class="hidden xs:inline">Inbox</span><span class="hidden xs:inline">Projects</span><span class="hidden xs:inline">Dashboards</span><span class="hidden xs:inline">Goals</span>
+                <span class="ml-auto mock-pill !text-[8px] !font-normal !text-[#888] w-[110px] hidden xs:block">Search</span>
+                <span class="mock-pill !rounded-full !px-[6px]">?</span>
+                <span class="avatar !w-[18px] !h-[18px]" style="background:#16302c"></span>
+              </div>
+
+              <div class="flex items-center justify-between mt-7 xs:ml-[6px]">
+                <h4 class="text-[16px] font-semibold">Calendar</h4>
+                <span class="mock-pill !text-[7px]">New Task</span>
+              </div>
+              <div class="flex gap-4 text-[7px] font-semibold text-[#666] mt-4 pb-2 border-b border-[#e6e5ea] xs:ml-[6px]">
+                <span>Day</span><span>Week</span><span class="text-[#222] border-b-2 border-[#222] pb-2 -mb-[9px]">Month</span>
+              </div>
+
+              <div class="grid grid-cols-1 xs:grid-cols-2 gap-6 xs:gap-10 mt-5 xs:px-6">
+                <div class="cal">
+                  <p class="font-semibold mb-3 text-[8px]">July 2024</p>
+                  <div class="cal-grid" id="cal-july"></div>
+                </div>
+                <div class="cal hidden xs:block">
+                  <p class="font-semibold mb-3 text-[8px]">August 2024</p>
+                  <div class="cal-grid" id="cal-august"></div>
+                </div>
+              </div>
+
+              <p class="text-[8px] font-semibold mt-5 xs:ml-[6px]">Upcoming</p>
+              <div class="flex items-center gap-2 mt-2 xs:ml-[6px]">
+                <span class="mock-pill !rounded-md !p-2">&#9675;</span>
+                <div class="text-[7px] leading-[1.4]"><b class="font-semibold">Review project proposal</b><br /><span class="text-[#777]">Due Today</span></div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= STATS ================= -->
+    <section class="pb-16 xs:pb-[90px]">
+      <div class="max-w-[1344px] mx-auto px-4 xs:px-6">
+        <h2 class="display h-sec text-center max-w-[800px] mx-auto">Work smarter, save time, and <em>scale faster with Worksy.</em></h2>
+
+        <div class="mt-12 xs:mt-[70px] grid grid-cols-1 xs:grid-cols-3 gap-10 xs:gap-6 text-center">
+          <div class="px-2 xs:px-6">
+            <p class="text-[16px]">Task automation you can trust</p>
+            <p class="display text-[30px] xs:text-[34px] text-plum-deep font-medium mt-1">3,800+ hours</p>
+            <p class="mt-2 text-[14px] leading-[1.65]">Average time saved annually across teams using Worksy’s workflow automation and task management.</p>
+          </div>
+          <div class="px-2 xs:px-6">
+            <p class="text-[16px]">Faster project delivery</p>
+            <p class="display text-[30px] xs:text-[34px] text-plum-deep font-medium mt-1">27% improvement</p>
+            <p class="mt-2 text-[14px] leading-[1.65]">Teams using Worksy deliver projects ahead of schedule with clearer timelines and real-time updates.</p>
+          </div>
+          <div class="px-2 xs:px-6">
+            <p class="text-[16px]">Better team alignment</p>
+            <p class="display text-[30px] xs:text-[34px] text-plum-deep font-medium mt-1">92% adoption rate</p>
+            <p class="mt-2 text-[14px] leading-[1.65]">Employees actively use Worksy daily—ensuring nothing slips through the cracks.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= REVIEWS (guessed: only the top was visible in the screenshots) ================= -->
+    <section id="reviews" class="pb-16 xs:pb-[100px]">
+      <div class="max-w-[1344px] mx-auto px-4 xs:px-6 grid grid-cols-1 xs:grid-cols-[1fr_370px] gap-8 xs:gap-16 items-end">
+        <div class="pb-2">
+          <p class="display text-[34px] xs:text-[40px] text-ink">PixelCraft</p>
+          <blockquote class="mt-6 max-w-[760px] text-[18px] xs:text-[22px] leading-[1.5]">
+            “Worksy replaced three separate tools for us. Our designers and developers finally work from the same board, and deadlines stopped slipping.”
+          </blockquote>
+          <p class="mt-6 text-[16px] font-medium">Maya Collins</p>
+          <p class="text-[14px] text-[#555]">Creative Director, PixelCraft</p>
+        </div>
+        <div class="photo photo-c rounded-t-[28px] h-[300px] xs:h-[360px]"></div>
+      </div>
+    </section>
+
+    <!-- ================= BLOG ================= -->
+    <section id="blog" class="pb-16 xs:pb-[90px]">
+      <div class="max-w-[1344px] mx-auto px-4 xs:px-6">
+        <h2 class="display h-sec text-center">Insights to Help You <em>Work Smarter</em></h2>
+
+        <div class="mt-10 xs:mt-[56px] grid grid-cols-1 xs:grid-cols-3 gap-4 xs:gap-6">
+          <a href="#" class="bg-[#f3f1fd] rounded-[28px] p-6 min-h-[230px] flex flex-col justify-end gap-9">
+            <div>
+              <p class="text-[14px]">June 13, 2025</p>
+              <h3 class="mt-2 text-[18px] xs:text-[19px] leading-[1.38]">Unlocking Time Savings: The Impact of Task Automation on Your Weekly Routine</h3>
+            </div>
+            <span class="text-[16px]">Read Blog</span>
+          </a>
+          <a href="#" class="bg-plum text-white rounded-[28px] p-6 min-h-[230px] flex flex-col justify-end gap-9">
+            <div>
+              <p class="text-[14px]">June 13, 2025</p>
+              <h3 class="mt-2 text-[22px] xs:text-[24px] leading-[1.45]">Unlocking the Power of Project Visibility to Meet Deadlines Effortlessly</h3>
+            </div>
+            <span class="text-[16px]">Read Blog</span>
+          </a>
+          <a href="#" class="bg-[#f3f1fd] rounded-[28px] p-6 min-h-[230px] flex flex-col justify-end gap-9">
+            <div>
+              <p class="text-[14px]">June 13, 2025</p>
+              <h3 class="mt-2 text-[18px] xs:text-[19px] leading-[1.38]">5 Effective Strategies to Enhance Team Workflow Without the Need for New Tools</h3>
+            </div>
+            <span class="text-[16px]">Read Blog</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="pb-20 xs:pb-[100px]">
+      <div class="max-w-[1344px] mx-auto px-4 xs:px-6">
+        <h2 class="display h-sec text-center">Frequently Asked <em>Questions</em></h2>
+        <p class="mt-4 max-w-[700px] mx-auto text-center text-[16px] xs:text-[18px] leading-[1.6]">Everything you need to know about using Worksy—from getting started to scaling your workflow.</p>
+        <div class="mt-6 text-center">
+          <a href="#" class="inline-block bg-plum text-white rounded-full px-[15px] py-[15px] text-[15px] leading-none">View All FAQ</a>
+        </div>
+
+        <div class="faq mt-10 xs:mt-[48px] max-w-[1076px] mx-auto flex flex-col gap-[15px]">
+          <details class="bg-mist rounded-3xl" open>
+            <summary class="flex items-center justify-between gap-4 px-6 py-[18px] text-[17px] xs:text-[18px] font-semibold">
+              Who is this template for?
+              <svg class="chev shrink-0" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5l6 6 6-6"/></svg>
+            </summary>
+            <p class="px-6 pb-6 text-[15px] xs:text-[16px]">This template is for businesses, startups, and agencies looking for a professional head start on their website or project. It’s ideal for agencies with Wix Studio experience who are looking for a starting point for their clients, as well as businesses and startups with limited budgets who have some Wix Studio knowledge or are willing to learn. If you’re looking to save time, reduce design costs, and still launch with a high-quality site, this template offers a solid foundation to build on.</p>
+          </details>
+
+          <details class="bg-mist rounded-3xl">
+            <summary class="flex items-center justify-between gap-4 px-6 py-[18px] text-[17px] xs:text-[18px] font-semibold">
+              Is this a real website or just a template?
+              <svg class="chev shrink-0" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5l6 6 6-6"/></svg>
+            </summary>
+            <p class="px-6 pb-6 text-[15px] xs:text-[16px]">This is a template, not a live website for a specific business. It’s a Wix Studio template designed for web design agencies and businesses with Wix Studio experience to use as a starting point. You can customize it with your own content, branding, and features, then publish it as a fully functional website.</p>
+          </details>
+
+          <details class="bg-mist rounded-3xl">
+            <summary class="flex items-center justify-between gap-4 px-6 py-[18px] text-[17px] xs:text-[18px] font-semibold">
+              Do I need Wix Studio to use this template?
+              <svg class="chev shrink-0" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5l6 6 6-6"/></svg>
+            </summary>
+            <p class="px-6 pb-6 text-[15px] xs:text-[16px]">Yes, you’ll need a Wix Studio account to access, customize, and publish this template.</p>
+          </details>
+
+          <details class="bg-mist rounded-3xl">
+            <summary class="flex items-center justify-between gap-4 px-6 py-[18px] text-[17px] xs:text-[18px] font-semibold">
+              Do you offer support?
+              <svg class="chev shrink-0" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5l6 6 6-6"/></svg>
+            </summary>
+            <p class="px-6 pb-6 text-[15px] xs:text-[16px]">We don’t provide ongoing support for template usage. However, if there’s an issue or bug with the template itself, we’ll fix it and send you an updated version. If you need help customizing the template, onboarding support may be available *starting at $999, depending on the project’s size and scope.<br /><br />*Pricing is subject to change.</p>
+          </details>
+
+          <details class="bg-mist rounded-3xl">
+            <summary class="flex items-center justify-between gap-4 px-6 py-[18px] text-[17px] xs:text-[18px] font-semibold">
+              Will I get an invoice or receipt for my purchase?
+              <svg class="chev shrink-0" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5l6 6 6-6"/></svg>
+            </summary>
+            <p class="px-6 pb-6 text-[15px] xs:text-[16px]">If you purchased the template through the Wix Marketplace, Wix will automatically send you a receipt or invoice by email. We do not have access to your transaction details and cannot issue an invoice unless the template was purchased directly through our website.</p>
+          </details>
+
+          <details class="bg-mist rounded-3xl">
+            <summary class="flex items-center justify-between gap-4 px-6 py-[18px] text-[17px] xs:text-[18px] font-semibold">
+              Can I get a refund if I don’t use the template?
+              <svg class="chev shrink-0" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5l6 6 6-6"/></svg>
+            </summary>
+            <p class="px-6 pb-6 text-[15px] xs:text-[16px]">Templates are non-refundable under any circumstances. Please review the template preview thoroughly before purchasing. If there’s an issue with the design of the template that is identified, we’ll fix it and send an updated version.</p>
+          </details>
+
+          <details class="bg-mist rounded-3xl">
+            <summary class="flex items-center justify-between gap-4 px-6 py-[18px] text-[17px] xs:text-[18px] font-semibold">
+              Can I hire you to customize the template for me?
+              <svg class="chev shrink-0" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5l6 6 6-6"/></svg>
+            </summary>
+            <p class="px-6 pb-6 text-[15px] xs:text-[16px]">Yes, we offer a customization service when time allows. However, availability is limited, and we may not begin work for up to a month, as we prioritize custom design projects. This service is not a collaborative revision process — clients must provide all content, and we’ll simply update the template with your information (text, images, logos, etc.). No revisions or edit requests are included. *Pricing starts at $999, based on scope.<br /><br />*Pricing is subject to change.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer id="footer" class="bg-charcoal text-white">
+    <div class="max-w-[1344px] mx-auto px-4 xs:px-6 pt-12 xs:pt-[48px]">
+      <div class="flex flex-col xs:flex-row xs:justify-between gap-10">
+        <nav class="flex flex-col border-l-2 border-white/20 self-start">
+          <a href="#top" class="text-[15px] py-[9px] pl-[14px] -ml-[2px] border-l-2 border-violet">Home</a>
+          <a href="#features" class="text-[15px] py-[9px] pl-[14px]">Features</a>
+          <a href="#reviews" class="text-[15px] py-[9px] pl-[14px]">Reviews</a>
+          <a href="#footer" class="text-[15px] py-[9px] pl-[14px]">Contact</a>
+          <a href="#blog" class="text-[15px] py-[9px] pl-[14px]">Blog</a>
+        </nav>
+
+        <div class="xs:w-[494px]">
+          <a href="#top" class="flex items-center gap-2.5 mt-2" aria-label="Worksy home">
+            <svg width="31" height="31" viewBox="0 0 31 31" aria-hidden="true">
+              <rect x="0" y="0" width="17" height="31" rx="8.5" fill="#9b87f5" />
+              <rect x="10" y="0" width="21" height="31" rx="9" fill="#fff" />
+              <rect x="10" y="0" width="7" height="31" fill="#9b87f5" />
+            </svg>
+            <span class="font-semibold text-[17px]">Worksy</span>
+          </a>
+          <div class="flex gap-3 mt-5">
+            <a href="#" aria-label="Facebook" class="w-7 h-7 rounded-full bg-white flex items-center justify-center">
+              <svg width="28" height="28" viewBox="0 0 28 28"><path d="M15.2 22v-7h2.4l.4-2.8h-2.8v-1.8c0-.8.3-1.4 1.4-1.4H18V6.6c-.3 0-1.1-.1-2.1-.1-2.1 0-3.5 1.3-3.5 3.6v2.1H10V15h2.4v7h2.8Z" fill="#2e2e2e"/></svg>
+            </a>
+            <a href="#" aria-label="Instagram" class="w-7 h-7 rounded-full bg-white flex items-center justify-center">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#2e2e2e" stroke-width="1.6"><rect x="1.5" y="1.5" width="13" height="13" rx="4"/><circle cx="8" cy="8" r="3"/><circle cx="12" cy="4" r=".6" fill="#2e2e2e"/></svg>
+            </a>
+          </div>
+          <p class="mt-5 text-[13px] leading-[1.4]">
+            We’re committed to providing a safe, transparent, and accessible experience for all users.
+            <a href="#" class="underline">Privacy Policy</a> • <a href="#" class="underline">Terms &amp; Conditions</a> • <a href="#" class="underline">Accessibility</a> • <a href="#" class="underline">Cookie Policy</a>
+          </p>
+        </div>
+      </div>
+
+      <!-- big scrolling tagline -->
+      <div class="fade-x overflow-hidden mt-12 xs:mt-[56px]">
+        <div class="marquee-track slow" id="tagline-track">
+          <div class="flex shrink-0" data-set>
+            <span class="display !font-normal whitespace-nowrap text-[36px] xs:text-[54px] pr-10">Built for teams who get things done. Powered by Wix Studio.</span>
+          </div>
+        </div>
+      </div>
+
+      <p class="text-center text-[14px] pt-8 pb-12">
+        © 2035 by <a href="#" class="underline">Allioo.Studio</a>. Built on <a href="#" class="underline">Wix Studio</a>
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu (only exists below 500px)
+    const btn = document.getElementById("menu-btn");
+    const menu = document.getElementById("mobile-menu");
+    btn.addEventListener("click", () => {
+      const open = menu.classList.toggle("hidden") === false;
+      menu.classList.toggle("flex", open);
+      btn.setAttribute("aria-expanded", String(open));
+    });
+    menu.querySelectorAll("a").forEach(a => a.addEventListener("click", () => {
+      menu.classList.add("hidden"); menu.classList.remove("flex");
+    }));
+
+    // Seamless marquees: duplicate the first set
+    document.querySelectorAll("[data-set]").forEach(set => {
+      const track = set.parentElement;
+      for (let i = 0; i < 2; i++) {
+        // enough copies to always fill the width, in even pairs for the -50% loop
+        track.appendChild(set.cloneNode(true));
+      }
+      track.appendChild(set.cloneNode(true));
+    });
+
+    // Calendar grids (mockup): July / August, both start on a Wednesday, 30 days shown
+    function buildCal(id, markToday) {
+      const el = document.getElementById(id);
+      if (!el) return;
+      let html = "";
+      "SMTWTFS".split("").forEach(d => html += `<span style="font-weight:600">${d}</span>`);
+      for (let i = 0; i < 3; i++) html += "<span></span>";
+      for (let d = 1; d <= 30; d++) {
+        html += (markToday && d === 5) ? `<span class="today">${d}</span>` : `<span>${d}</span>`;
+      }
+      el.innerHTML = html;
+    }
+    buildCal("cal-july", true);
+    buildCal("cal-august", false);
+  </script>
+</body>
+</html>
