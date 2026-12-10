@@ -1,10 +1,3 @@
-/* ==========================================================
-   Worksy clone: custom styles
-   Tailwind (CDN) handles layout; this file holds what
-   Tailwind can't: fonts, fluid type, marquee, photos, mockups.
-   Only ONE breakpoint is used everywhere: 500px
-   ========================================================== */
-
 :root {
   --ink: #2b2b2b;
   --plum: #3f3359;
@@ -32,9 +25,103 @@ body {
   color: var(--ink);
   background: #fff;
   -webkit-font-smoothing: antialiased;
+  animation: page-enter 1s ease-out 1.2s both;
 }
 
-/* ---------- Display type (headings) ---------- */
+main {
+  overflow-x: clip;
+}
+
+header {
+  animation: header-enter .7s ease-out 1.2s both;
+}
+
+main > section:first-child {
+  animation: hero-enter .9s 1.25s cubic-bezier(.2, .7, .2, 1) both;
+}
+
+main > section:not(:first-child) {
+  animation: section-enter-up .8s 1.3s cubic-bezier(.2, .7, .2, 1) both;
+}
+
+main > section:nth-child(3n + 1):not(:first-child) {
+  animation-name: section-enter-left;
+  animation-delay: 1.35s;
+}
+
+main > section:nth-child(3n):not(:first-child) {
+  animation-name: section-enter-right;
+  animation-delay: 1.4s;
+}
+
+@keyframes page-enter {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes header-enter {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes hero-enter {
+  from {
+    opacity: 0;
+    transform: translateY(48px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes section-enter-up {
+  from {
+    opacity: 0;
+    transform: translateY(48px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes section-enter-left {
+  from {
+    opacity: 0;
+    transform: translateX(-48px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes section-enter-right {
+  from {
+    opacity: 0;
+    transform: translateX(48px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
 .display {
   font-family: "Wix Madefor Display", "Wix Madefor Text", system-ui, sans-serif;
   font-weight: 600;
@@ -61,7 +148,6 @@ body {
   line-height: 1.2;
 }
 
-/* ---------- Photos (drop your own files in /images) ---------- */
 .photo {
   background-size: cover;
   background-position: center;
@@ -87,7 +173,6 @@ body {
   height: clamp(260px, 44vw, 600px);
 }
 
-/* ---------- Marquees ---------- */
 .fade-x {
   -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
   mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
@@ -114,12 +199,14 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  body,
+  header,
+  main > section,
   .marquee-track {
     animation: none;
   }
 }
 
-/* ---------- Nav ---------- */
 .nav-link {
   font-size: 15px;
   padding-bottom: 2px;
@@ -130,7 +217,6 @@ body {
   text-underline-offset: 4px;
 }
 
-/* ---------- FAQ ---------- */
 .faq summary {
   list-style: none;
   cursor: pointer;
@@ -153,7 +239,6 @@ body {
   line-height: 1.6;
 }
 
-/* ---------- Dashboard mockups ---------- */
 .mock {
   background: #fafafb;
   color: #222;
@@ -269,11 +354,4 @@ body {
   height: 22px;
   line-height: 22px;
   margin: -3px auto;
-}
-
-/* ---------- The single breakpoint: 500px ---------- */
-@media (min-width: 500px) {
-  .mock-nav-item {
-    font-size: 10px;
-  }
 }

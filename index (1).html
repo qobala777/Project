@@ -9,12 +9,11 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@400;500;600;700&family=Wix+Madefor+Text:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-  <!-- Tailwind: ONE breakpoint only -> xs: = min-width 500px -->
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script>
     tailwind.config = {
       theme: {
-        screens: { xs: "500px" },
+        screens: { xs: "768px", sm: "640px", md: "768px", lg: "1024px", xl: "1280px", "2xl": "1536px" },
         extend: {
           colors: {
             ink: "#2b2b2b",
@@ -36,7 +35,6 @@
 
 <body>
 
-  <!-- ================= HEADER ================= -->
   <header class="fixed inset-x-0 top-0 z-50 bg-white shadow-[0_1px_4px_rgba(0,0,0,.12)]">
     <div class="max-w-[1440px] mx-auto h-16 xs:h-[67px] px-4 flex items-center justify-between">
       <div class="flex items-center gap-4 xs:gap-5">
@@ -68,7 +66,6 @@
       </div>
     </div>
 
-    <!-- mobile menu (below 500px only) -->
     <nav id="mobile-menu" class="hidden xs:hidden border-t border-black/10 bg-white px-4 py-3 flex-col gap-3 text-[16px]">
       <a href="./index%20(1).html#top" class="py-1 underline underline-offset-4">Home</a>
       <a href="./features.html" class="py-1">Features</a>
@@ -85,7 +82,6 @@
 
   <main id="top" class="pt-16 xs:pt-[67px]">
 
-    <!-- ================= HERO ================= -->
     <section class="bg-lav pt-14 xs:pt-[100px] pb-14 xs:pb-[96px]">
       <div class="max-w-[1344px] mx-auto px-4 xs:px-6">
         <h1 class="display h-hero text-plum-deep text-center max-w-[700px] mx-auto">
@@ -106,13 +102,11 @@
       </div>
     </section>
 
-    <!-- ================= TRUSTED BY ================= -->
     <section class="bg-white py-12 xs:py-[72px]">
       <div class="max-w-[1344px] mx-auto px-4 xs:px-6 flex flex-col xs:flex-row xs:items-center gap-6 xs:gap-10">
         <p class="text-[18px] font-medium shrink-0 xs:w-[300px]">Trusted by Leading Teams</p>
         <div class="fade-x overflow-hidden flex-1">
           <div class="marquee-track" id="logo-track">
-            <!-- one set; JS duplicates it for a seamless loop -->
             <div class="flex items-center shrink-0" data-set>
               <div class="logo-item flex items-center gap-1.5 mx-[46px]">
                 <svg width="26" height="26" viewBox="0 0 26 26"><path d="M13 2 7 8l6 3 6-3-6-6Zm-6 9 6 3 6-3 3 4-9 4.5L4 15l3-4Zm-3 6.5L13 22l9-4.5" fill="#111"/></svg>
@@ -140,7 +134,6 @@
       </div>
     </section>
 
-    <!-- ================= FEATURES INTRO ================= -->
     <section id="features" class="pb-10 xs:pb-[60px]">
       <div class="max-w-[1344px] mx-auto px-4 xs:px-6">
         <h2 class="display h-sec max-w-[760px] text-ink">
@@ -173,7 +166,6 @@
       </div>
     </section>
 
-    <!-- ================= SEE YOUR WORK ================= -->
     <section class="pt-10 xs:pt-[70px] pb-16 xs:pb-[90px]">
       <div class="max-w-[1344px] mx-auto px-4 xs:px-6">
         <div class="text-center">
@@ -183,9 +175,7 @@
           </p>
         </div>
 
-        <!-- Row 1 -->
         <div class="mt-12 xs:mt-[50px] grid grid-cols-1 xs:grid-cols-[2.08fr_1fr] gap-3">
-          <!-- Dark card with list mockup -->
           <article class="bg-plum text-white rounded-[40px] overflow-hidden pt-10 xs:pt-12 px-5 xs:px-8 text-center flex flex-col h-[560px] xs:h-[640px]">
             <h3 class="display h-card max-w-[520px] mx-auto">See your team’s work <em>come to life.</em></h3>
             <p class="mt-5 max-w-[640px] mx-auto text-[15px] xs:text-[16px] leading-[1.6]">
@@ -242,7 +232,6 @@
             </div>
           </article>
 
-          <!-- Light purple card -->
           <article class="bg-lav-2 rounded-[40px] p-7 xs:p-9 flex flex-col justify-between min-h-[380px] xs:min-h-0 xs:h-[640px]">
             <h3 class="display h-card text-ink">Work your way, <em>without the busywork.</em></h3>
             <div>
@@ -254,7 +243,6 @@
           </article>
         </div>
 
-        <!-- Row 2: calendar -->
         <article class="mt-12 xs:mt-12 bg-plum text-white rounded-[40px] overflow-hidden grid grid-cols-1 xs:grid-cols-[0.95fr_1.05fr] xs:min-h-[394px]">
           <div class="p-8 xs:p-12 flex flex-col justify-center">
             <h3 class="display h-card">Stay <em>on track</em> with Calendar View</h3>
@@ -306,7 +294,6 @@
       </div>
     </section>
 
-    <!-- ================= STATS ================= -->
     <section class="pb-16 xs:pb-[90px]">
       <div class="max-w-[1344px] mx-auto px-4 xs:px-6">
         <h2 class="display h-sec text-center max-w-[800px] mx-auto">Work smarter, save time, and <em>scale faster with Worksy.</em></h2>
@@ -331,7 +318,6 @@
       </div>
     </section>
 
-    <!-- ================= REVIEWS (guessed: only the top was visible in the screenshots) ================= -->
     <section id="reviews" class="pb-16 xs:pb-[100px]">
       <div class="max-w-[1344px] mx-auto px-4 xs:px-6 grid grid-cols-1 xs:grid-cols-[1fr_370px] gap-8 xs:gap-16 items-end">
         <div class="pb-2">
@@ -346,7 +332,6 @@
       </div>
     </section>
 
-    <!-- ================= BLOG ================= -->
     <section id="blog" class="pb-16 xs:pb-[90px]">
       <div class="max-w-[1344px] mx-auto px-4 xs:px-6">
         <h2 class="display h-sec text-center">Insights to Help You <em>Work Smarter</em></h2>
@@ -377,7 +362,6 @@
       </div>
     </section>
 
-    <!-- ================= FAQ ================= -->
     <section id="faq" class="pb-20 xs:pb-[100px]">
       <div class="max-w-[1344px] mx-auto px-4 xs:px-6">
         <h2 class="display h-sec text-center">Frequently Asked <em>Questions</em></h2>
@@ -448,7 +432,6 @@
 
   </main>
 
-  <!-- ================= FOOTER ================= -->
   <footer id="footer" class="bg-charcoal text-white">
     <div class="max-w-[1344px] mx-auto px-4 xs:px-6 pt-12 xs:pt-[48px]">
       <div class="flex flex-col min-[1000px]:flex-row min-[1000px]:justify-between gap-10">
@@ -493,7 +476,6 @@
         </div>
       </div>
 
-      <!-- big scrolling tagline -->
       <div class="fade-x overflow-hidden mt-12 xs:mt-[56px]">
         <div class="marquee-track slow" id="tagline-track">
           <div class="flex shrink-0" data-set>
@@ -509,7 +491,6 @@
   </footer>
 
   <script>
-    // Mobile menu (only exists below 500px)
     const btn = document.getElementById("menu-btn");
     const menu = document.getElementById("mobile-menu");
     btn.addEventListener("click", () => {
@@ -521,17 +502,14 @@
       menu.classList.add("hidden"); menu.classList.remove("flex");
     }));
 
-    // Seamless marquees: duplicate the first set
     document.querySelectorAll("[data-set]").forEach(set => {
       const track = set.parentElement;
       for (let i = 0; i < 2; i++) {
-        // enough copies to always fill the width, in even pairs for the -50% loop
         track.appendChild(set.cloneNode(true));
       }
       track.appendChild(set.cloneNode(true));
     });
 
-    // Calendar grids (mockup): July / August, both start on a Wednesday, 30 days shown
     function buildCal(id, markToday) {
       const el = document.getElementById(id);
       if (!el) return;
