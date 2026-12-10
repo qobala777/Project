@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Talk to Worksy about a product demo, your team's workflow, or plan options." />
+  <title>Contact & Demo | Worksy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@400;500;600;700&family=Wix+Madefor+Text:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        screens: { xs: "500px" },
+        extend: {
+          colors: {
+            ink: "#2b2b2b",
+            plum: "#3f3359",
+            "plum-deep": "#3b2f5e",
+            lav: "#ece8fb",
+            "lav-2": "#d0c8f8",
+            mist: "#f1effa",
+            violet: "#9b87f5",
+            charcoal: "#2e2e2e"
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="fixed inset-x-0 top-0 z-50 bg-white shadow-[0_1px_4px_rgba(0,0,0,.12)]">
+    <div class="max-w-[1440px] mx-auto h-16 xs:h-[67px] px-4 flex items-center justify-between">
+      <a href="./index%20(1).html#top" aria-label="Worksy home"><img src="images/worksy-logo.png" width="92" height="36" alt="Worksy" /></a>
+      <nav class="hidden xs:flex items-center gap-4 text-[13px]">
+        <a href="./index%20(1).html#top" class="nav-link">Home</a><a href="./features.html" class="nav-link">Features</a><a href="./pricing.html" class="nav-link">Pricing</a><a href="./case-studies.html" class="nav-link">Stories</a><a href="./blog.html" class="nav-link">Blog</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="#demo" class="bg-ink text-white text-[13px] rounded-full px-4 py-3 leading-none">Book a Demo</a>
+        <details class="xs:hidden relative">
+          <summary class="list-none cursor-pointer p-1" aria-label="Open menu"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2b2b2b" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16" /></svg></summary>
+          <nav class="absolute right-0 top-full mt-2 w-52 rounded-xl bg-white p-4 shadow-lg flex flex-col gap-3">
+            <a href="./index%20(1).html#top">Home</a><a href="./features.html">Features</a><a href="./pricing.html">Pricing</a><a href="./case-studies.html">Case Studies</a><a href="./blog.html">Blog</a><a href="./integrations.html">Integrations</a><a href="./templates.html">Templates</a><a href="./help-center.html">Help Center</a><a href="./about.html">About</a><a href="./contact.html">Contact</a>
+          </nav>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <main class="pt-16 xs:pt-[67px]">
+    <section class="bg-lav px-4 py-16 xs:py-20 text-center">
+      <p class="text-sm font-semibold uppercase tracking-[.16em] text-plum">Let's talk</p>
+      <h1 class="display h-hero max-w-[800px] mx-auto mt-4 text-plum-deep">A clearer workflow starts with a conversation.</h1>
+      <p class="max-w-[650px] mx-auto mt-5 text-[17px] leading-relaxed">Tell us what your team is working on. We can walk you through Worksy and help you explore the right setup.</p>
+    </section>
+
+    <section id="demo" class="scroll-mt-[90px] max-w-[1100px] mx-auto px-4 xs:px-6 py-14 xs:py-20 grid grid-cols-1 xs:grid-cols-[.8fr_1.2fr] gap-10">
+      <div>
+        <h2 class="display text-3xl">Get in touch</h2>
+        <p class="mt-4 leading-relaxed text-[#555]">Share a few details and your email app will open with a draft message you can review before sending.</p>
+        <div class="mt-8 rounded-[24px] bg-mist p-6">
+          <p class="text-sm font-semibold text-plum">Email</p>
+          <a href="mailto:hello@worksy.com" class="mt-2 inline-block underline underline-offset-4">hello@worksy.com</a>
+          <p class="mt-5 text-sm leading-relaxed text-[#555]">The email address is sample content for this template. Replace it with your team's inbox before publishing.</p>
+        </div>
+      </div>
+
+      <form id="contact-form" class="rounded-[28px] border border-[#e9e6f2] p-6 xs:p-8">
+        <div class="grid grid-cols-1 xs:grid-cols-2 gap-4">
+          <label class="text-sm font-medium">Name
+            <input name="name" required autocomplete="name" class="mt-2 w-full rounded-xl border border-[#d8d4e4] px-4 py-3 font-normal outline-none focus:border-plum" />
+          </label>
+          <label class="text-sm font-medium">Work email
+            <input name="email" type="email" required autocomplete="email" class="mt-2 w-full rounded-xl border border-[#d8d4e4] px-4 py-3 font-normal outline-none focus:border-plum" />
+          </label>
+        </div>
+        <label class="mt-4 block text-sm font-medium">What would you like to discuss?
+          <select name="topic" class="mt-2 w-full rounded-xl border border-[#d8d4e4] bg-white px-4 py-3 font-normal outline-none focus:border-plum">
+            <option>Product demo</option>
+            <option>Pricing and plans</option>
+            <option>Team workflow</option>
+          </select>
+        </label>
+        <label class="mt-4 block text-sm font-medium">A little about your team
+          <textarea name="message" rows="4" class="mt-2 w-full rounded-xl border border-[#d8d4e4] px-4 py-3 font-normal outline-none focus:border-plum"></textarea>
+        </label>
+        <button type="submit" class="mt-6 rounded-full bg-plum px-5 py-3 text-white">Open email draft</button>
+        <p class="mt-3 text-xs leading-relaxed text-[#666]">This static page opens your email app; it does not send or store form details.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="bg-charcoal text-white">
+    <div class="max-w-[1200px] mx-auto px-4 xs:px-6 py-10">
+      <div class="flex flex-col xs:flex-row justify-between gap-8">
+        <div><a href="./index%20(1).html#top" class="display text-2xl">Worksy</a><p class="mt-3 max-w-sm text-sm leading-relaxed text-white/70">One place for every task, project, and goal.</p></div>
+        <nav class="flex flex-wrap gap-x-6 gap-y-3 text-sm"><a href="./index%20(1).html#top">Home</a><a href="./features.html">Features</a><a href="./pricing.html">Pricing</a><a href="./case-studies.html">Case Studies</a><a href="./blog.html">Blog</a><a href="./integrations.html">Integrations</a><a href="./templates.html">Templates</a><a href="./help-center.html">Help Center</a><a href="./about.html">About</a><a href="./contact.html">Contact</a></nav>
+      </div>
+      <p class="mt-8 border-t border-white/15 pt-5 text-xs text-white/60">© 2035 Worksy. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("contact-form").addEventListener("submit", event => {
+      event.preventDefault();
+      const formData = new FormData(event.currentTarget);
+      const subject = `Worksy inquiry from ${formData.get("name")}`;
+      const body = [
+        `Name: ${formData.get("name")}`,
+        `Email: ${formData.get("email")}`,
+        `Topic: ${formData.get("topic")}`,
+        "",
+        String(formData.get("message") || "")
+      ].join("\n");
+      window.location.href = `mailto:hello@worksy.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    });
+  </script>
+</body>
+</html>

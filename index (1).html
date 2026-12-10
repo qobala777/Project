@@ -37,23 +37,18 @@
 <body>
 
   <!-- ================= HEADER ================= -->
-  <header class="sticky top-0 z-50 bg-white shadow-[0_1px_4px_rgba(0,0,0,.12)]">
+  <header class="fixed inset-x-0 top-0 z-50 bg-white shadow-[0_1px_4px_rgba(0,0,0,.12)]">
     <div class="max-w-[1440px] mx-auto h-16 xs:h-[67px] px-4 flex items-center justify-between">
       <div class="flex items-center gap-4 xs:gap-5">
-        <a href="#top" class="flex items-center gap-2.5" aria-label="Worksy home">
-          <svg width="31" height="31" viewBox="0 0 31 31" aria-hidden="true">
-            <rect x="0" y="0" width="17" height="31" rx="8.5" fill="#9b87f5" />
-            <rect x="10" y="0" width="21" height="31" rx="9" fill="#3f3359" />
-            <rect x="10" y="0" width="7" height="31" fill="#9b87f5" opacity="0" />
-          </svg>
-          <span class="font-semibold text-[17px]">Worksy</span>
+        <a href="./index%20(1).html#top" class="flex items-center gap-2.5" aria-label="Worksy home">
+          <img src="images/worksy-logo.png" width="92" height="36" alt="" class="-translate-y-[5px]" />
         </a>
         <nav class="hidden xs:flex items-center gap-6 ml-1">
-          <a href="#top" class="nav-link active">Home</a>
-          <a href="#features" class="nav-link">Features</a>
-          <a href="#reviews" class="nav-link">Reviews</a>
-          <a href="#footer" class="nav-link">Contact</a>
-          <a href="#blog" class="nav-link">Blog</a>
+          <a href="./index%20(1).html#top" class="nav-link active">Home</a>
+          <a href="./features.html" class="nav-link">Features</a>
+          <a href="./pricing.html" class="nav-link">Pricing</a>
+          <a href="./case-studies.html" class="nav-link">Case Studies</a>
+          <a href="./blog.html" class="nav-link">Blog</a>
         </nav>
       </div>
 
@@ -66,7 +61,7 @@
           </svg>
           Log In
         </a>
-        <a href="#" class="bg-ink text-white text-[14px] rounded-full px-[15px] py-[11px] leading-none">Get Started</a>
+        <a href="./contact.html" class="bg-ink text-white text-[14px] rounded-full px-[15px] py-[11px] leading-none">Get Started</a>
         <button id="menu-btn" class="xs:hidden p-1" aria-label="Open menu" aria-expanded="false">
           <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2b2b2b" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
         </button>
@@ -75,16 +70,20 @@
 
     <!-- mobile menu (below 500px only) -->
     <nav id="mobile-menu" class="hidden xs:hidden border-t border-black/10 bg-white px-4 py-3 flex-col gap-3 text-[16px]">
-      <a href="#top" class="py-1 underline underline-offset-4">Home</a>
-      <a href="#features" class="py-1">Features</a>
-      <a href="#reviews" class="py-1">Reviews</a>
-      <a href="#footer" class="py-1">Contact</a>
-      <a href="#blog" class="py-1">Blog</a>
-      <a href="#" class="py-1">Log In</a>
+      <a href="./index%20(1).html#top" class="py-1 underline underline-offset-4">Home</a>
+      <a href="./features.html" class="py-1">Features</a>
+      <a href="./pricing.html" class="py-1">Pricing</a>
+      <a href="./case-studies.html" class="py-1">Case Studies</a>
+      <a href="./blog.html" class="py-1">Blog</a>
+      <a href="./integrations.html" class="py-1">Integrations</a>
+      <a href="./templates.html" class="py-1">Templates</a>
+      <a href="./help-center.html" class="py-1">Help Center</a>
+      <a href="./about.html" class="py-1">About</a>
+      <a href="./contact.html" class="py-1">Contact</a>
     </nav>
   </header>
 
-  <main id="top">
+  <main id="top" class="pt-16 xs:pt-[67px]">
 
     <!-- ================= HERO ================= -->
     <section class="bg-lav pt-14 xs:pt-[100px] pb-14 xs:pb-[96px]">
@@ -96,13 +95,13 @@
           Worksy helps your team plan, track, and collaborate on tasks, projects, and goals—all in one organized workspace.
         </p>
         <div class="mt-8 flex flex-wrap items-center justify-center gap-3 xs:gap-[21px]">
-          <a href="#" class="bg-plum text-white rounded-full px-4 py-[14px] text-[17px] leading-none">Get Started</a>
+          <a href="./contact.html" class="bg-plum text-white rounded-full px-4 py-[14px] text-[17px] leading-none">Get Started</a>
           <a href="#features" class="border border-plum text-[#2f2a4a] rounded-full px-4 py-[14px] text-[17px] leading-none">Check Out The Features!</a>
         </div>
 
-        <div class="mt-12 xs:mt-12 grid grid-cols-1 xs:grid-cols-2 gap-3">
-          <div class="photo photo-a hero-photo rounded-[28px]"></div>
-          <div class="photo photo-b hero-photo rounded-[28px]"></div>
+        <div class="mt-12 xs:mt-12 flex flex-col xs:flex-row gap-3">
+          <div class="photo photo-a hero-photo rounded-[28px] w-full xs:w-auto xs:flex-1"></div>
+          <div class="photo photo-b hero-photo rounded-[28px] w-full xs:w-auto xs:flex-1"></div>
         </div>
       </div>
     </section>
@@ -193,7 +192,7 @@
               Switch between list, board, or calendar views to manage projects your way. Worksy gives you the visibility and flexibility to keep every task moving forward.
             </p>
             <div class="mt-6">
-              <a href="#" class="inline-block bg-[#f4f1ff] text-plum rounded-full px-[15px] py-[15px] text-[16px] leading-none">Explore Features</a>
+              <a href="./features.html" class="inline-block bg-[#f4f1ff] text-plum rounded-full px-[15px] py-[15px] text-[16px] leading-none">Explore Features</a>
             </div>
 
             <div class="mock mt-10 xs:mt-12 rounded-t-xl text-left grid grid-cols-1 xs:grid-cols-[200px_1fr] flex-1">
@@ -250,7 +249,7 @@
               <p class="text-[16px] xs:text-[17px] leading-[1.25] text-ink">
                 Customize tasks, timelines, and team views to match how you operate. Worksy makes it effortless to keep projects on track—no learning curve, just clarity.
               </p>
-              <a href="#" class="inline-block mt-6 bg-plum text-white rounded-full px-[15px] py-[15px] text-[16px] leading-none">Get Started</a>
+              <a href="./contact.html" class="inline-block mt-6 bg-plum text-white rounded-full px-[15px] py-[15px] text-[16px] leading-none">Get Started</a>
             </div>
           </article>
         </div>
@@ -263,7 +262,7 @@
               Visualize your tasks, deadlines, and priorities in a clean, flexible calendar. Switch between day, week, and month views to plan and manage your time with confidence.
             </p>
             <div class="mt-6">
-              <a href="#" class="inline-block bg-[#f4f1ff] text-plum rounded-full px-[15px] py-[15px] text-[16px] leading-none">Explore Features</a>
+              <a href="./features.html" class="inline-block bg-[#f4f1ff] text-plum rounded-full px-[15px] py-[15px] text-[16px] leading-none">Explore Features</a>
             </div>
           </div>
 
@@ -343,7 +342,7 @@
           <p class="mt-6 text-[16px] font-medium">Maya Collins</p>
           <p class="text-[14px] text-[#555]">Creative Director, PixelCraft</p>
         </div>
-        <div class="photo photo-c rounded-t-[28px] h-[300px] xs:h-[360px]"></div>
+        <div class="photo photo-c rounded-[28px] h-[300px] xs:h-[360px]"></div>
       </div>
     </section>
 
@@ -353,21 +352,21 @@
         <h2 class="display h-sec text-center">Insights to Help You <em>Work Smarter</em></h2>
 
         <div class="mt-10 xs:mt-[56px] grid grid-cols-1 xs:grid-cols-3 gap-4 xs:gap-6">
-          <a href="#" class="bg-[#f3f1fd] rounded-[28px] p-6 min-h-[230px] flex flex-col justify-end gap-9">
+          <a href="./blog.html#automation" class="bg-[#f3f1fd] rounded-[28px] p-6 min-h-[230px] flex flex-col justify-end gap-9">
             <div>
               <p class="text-[14px]">June 13, 2025</p>
               <h3 class="mt-2 text-[18px] xs:text-[19px] leading-[1.38]">Unlocking Time Savings: The Impact of Task Automation on Your Weekly Routine</h3>
             </div>
             <span class="text-[16px]">Read Blog</span>
           </a>
-          <a href="#" class="bg-plum text-white rounded-[28px] p-6 min-h-[230px] flex flex-col justify-end gap-9">
+          <a href="./blog.html#visibility" class="bg-plum text-white rounded-[28px] p-6 min-h-[230px] flex flex-col justify-end gap-9">
             <div>
               <p class="text-[14px]">June 13, 2025</p>
               <h3 class="mt-2 text-[22px] xs:text-[24px] leading-[1.45]">Unlocking the Power of Project Visibility to Meet Deadlines Effortlessly</h3>
             </div>
             <span class="text-[16px]">Read Blog</span>
           </a>
-          <a href="#" class="bg-[#f3f1fd] rounded-[28px] p-6 min-h-[230px] flex flex-col justify-end gap-9">
+          <a href="./blog.html#teamwork" class="bg-[#f3f1fd] rounded-[28px] p-6 min-h-[230px] flex flex-col justify-end gap-9">
             <div>
               <p class="text-[14px]">June 13, 2025</p>
               <h3 class="mt-2 text-[18px] xs:text-[19px] leading-[1.38]">5 Effective Strategies to Enhance Team Workflow Without the Need for New Tools</h3>
@@ -379,12 +378,12 @@
     </section>
 
     <!-- ================= FAQ ================= -->
-    <section class="pb-20 xs:pb-[100px]">
+    <section id="faq" class="pb-20 xs:pb-[100px]">
       <div class="max-w-[1344px] mx-auto px-4 xs:px-6">
         <h2 class="display h-sec text-center">Frequently Asked <em>Questions</em></h2>
         <p class="mt-4 max-w-[700px] mx-auto text-center text-[16px] xs:text-[18px] leading-[1.6]">Everything you need to know about using Worksy—from getting started to scaling your workflow.</p>
         <div class="mt-6 text-center">
-          <a href="#" class="inline-block bg-plum text-white rounded-full px-[15px] py-[15px] text-[15px] leading-none">View All FAQ</a>
+          <a href="#faq" class="inline-block bg-plum text-white rounded-full px-[15px] py-[15px] text-[15px] leading-none">View All FAQ</a>
         </div>
 
         <div class="faq mt-10 xs:mt-[48px] max-w-[1076px] mx-auto flex flex-col gap-[15px]">
@@ -452,17 +451,26 @@
   <!-- ================= FOOTER ================= -->
   <footer id="footer" class="bg-charcoal text-white">
     <div class="max-w-[1344px] mx-auto px-4 xs:px-6 pt-12 xs:pt-[48px]">
-      <div class="flex flex-col xs:flex-row xs:justify-between gap-10">
-        <nav class="flex flex-col border-l-2 border-white/20 self-start">
-          <a href="#top" class="text-[15px] py-[9px] pl-[14px] -ml-[2px] border-l-2 border-violet">Home</a>
-          <a href="#features" class="text-[15px] py-[9px] pl-[14px]">Features</a>
-          <a href="#reviews" class="text-[15px] py-[9px] pl-[14px]">Reviews</a>
-          <a href="#footer" class="text-[15px] py-[9px] pl-[14px]">Contact</a>
-          <a href="#blog" class="text-[15px] py-[9px] pl-[14px]">Blog</a>
+      <div class="flex flex-col min-[1000px]:flex-row min-[1000px]:justify-between gap-10">
+        <nav class="grid grid-cols-1 xs:grid-cols-2 gap-x-10 gap-y-4 self-start">
+          <div class="flex flex-col border-l-2 border-white/20">
+            <a href="./index%20(1).html#top" class="text-[15px] py-[9px] pl-[14px] -ml-[2px] border-l-2 border-violet">Home</a>
+            <a href="./features.html" class="text-[15px] py-[9px] pl-[14px]">Features</a>
+            <a href="./pricing.html" class="text-[15px] py-[9px] pl-[14px]">Pricing</a>
+            <a href="./case-studies.html" class="text-[15px] py-[9px] pl-[14px]">Case Studies</a>
+            <a href="./blog.html" class="text-[15px] py-[9px] pl-[14px]">Blog</a>
+          </div>
+          <div class="flex flex-col border-l-2 border-white/20">
+            <a href="./integrations.html" class="text-[15px] py-[9px] pl-[14px]">Integrations</a>
+            <a href="./templates.html" class="text-[15px] py-[9px] pl-[14px]">Templates</a>
+            <a href="./help-center.html" class="text-[15px] py-[9px] pl-[14px]">Help Center</a>
+            <a href="./about.html" class="text-[15px] py-[9px] pl-[14px]">About</a>
+            <a href="./contact.html" class="text-[15px] py-[9px] pl-[14px]">Contact</a>
+          </div>
         </nav>
 
-        <div class="xs:w-[494px]">
-          <a href="#top" class="flex items-center gap-2.5 mt-2" aria-label="Worksy home">
+        <div class="w-full min-[1000px]:w-[494px]">
+          <a href="./index%20(1).html#top" class="flex items-center gap-2.5 mt-2" aria-label="Worksy home">
             <svg width="31" height="31" viewBox="0 0 31 31" aria-hidden="true">
               <rect x="0" y="0" width="17" height="31" rx="8.5" fill="#9b87f5" />
               <rect x="10" y="0" width="21" height="31" rx="9" fill="#fff" />

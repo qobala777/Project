@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Compare Worksy plans for individuals, growing teams, and organizations." />
+  <title>Pricing | Worksy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@400;500;600;700&family=Wix+Madefor+Text:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        screens: { xs: "500px" },
+        extend: {
+          colors: {
+            ink: "#2b2b2b",
+            plum: "#3f3359",
+            "plum-deep": "#3b2f5e",
+            lav: "#ece8fb",
+            "lav-2": "#d0c8f8",
+            mist: "#f1effa",
+            violet: "#9b87f5",
+            charcoal: "#2e2e2e"
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="fixed inset-x-0 top-0 z-50 bg-white shadow-[0_1px_4px_rgba(0,0,0,.12)]">
+    <div class="max-w-[1440px] mx-auto h-16 xs:h-[67px] px-4 flex items-center justify-between">
+      <a href="./index%20(1).html#top" aria-label="Worksy home"><img src="images/worksy-logo.png" width="92" height="36" alt="Worksy" /></a>
+      <nav class="hidden xs:flex items-center gap-4 text-[13px]">
+        <a href="./index%20(1).html#top" class="nav-link">Home</a>
+        <a href="./features.html" class="nav-link">Features</a>
+        <a href="./pricing.html" class="nav-link active">Pricing</a>
+        <a href="./case-studies.html" class="nav-link">Stories</a>
+        <a href="./blog.html" class="nav-link">Blog</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="./contact.html#demo" class="bg-ink text-white text-[13px] rounded-full px-4 py-3 leading-none">Book a Demo</a>
+        <details class="xs:hidden relative">
+          <summary class="list-none cursor-pointer p-1" aria-label="Open menu">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2b2b2b" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+          </summary>
+          <nav class="absolute right-0 top-full mt-2 w-52 rounded-xl bg-white p-4 shadow-lg flex flex-col gap-3">
+            <a href="./index%20(1).html#top">Home</a><a href="./features.html">Features</a><a href="./pricing.html">Pricing</a><a href="./case-studies.html">Case Studies</a><a href="./blog.html">Blog</a><a href="./integrations.html">Integrations</a><a href="./templates.html">Templates</a><a href="./help-center.html">Help Center</a><a href="./about.html">About</a><a href="./contact.html">Contact</a>
+          </nav>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <main class="pt-16 xs:pt-[67px]">
+    <section class="bg-lav px-4 py-16 xs:py-20 text-center">
+      <p class="text-sm font-semibold uppercase tracking-[.16em] text-plum">Simple plans</p>
+      <h1 class="display h-hero max-w-[800px] mx-auto mt-4 text-plum-deep">A plan for the way your team works.</h1>
+      <p class="max-w-[650px] mx-auto mt-5 text-[17px] leading-relaxed">Start small, add teammates when you need them, and find the right fit for your workflow.</p>
+    </section>
+
+    <section class="max-w-[1200px] mx-auto px-4 xs:px-6 py-14 xs:py-20">
+      <div class="grid grid-cols-1 xs:grid-cols-3 gap-4 items-stretch">
+        <article class="rounded-[28px] border border-[#e9e6f2] p-6 xs:p-8 flex flex-col">
+          <p class="text-sm font-semibold text-plum">Starter</p>
+          <h2 class="display text-3xl mt-3">Free</h2>
+          <p class="mt-3 min-h-[48px] text-sm leading-relaxed text-[#555]">For individuals and small teams getting organized.</p>
+          <a href="./contact.html#demo" class="mt-6 rounded-full border border-plum px-4 py-3 text-center text-plum">Get started</a>
+          <ul class="mt-7 space-y-3 text-sm">
+            <li>Task lists and project boards</li>
+            <li>Calendar view</li>
+            <li>Basic team collaboration</li>
+          </ul>
+        </article>
+
+        <article class="rounded-[28px] border-2 border-violet bg-mist p-6 xs:p-8 flex flex-col">
+          <p class="text-sm font-semibold text-plum">Team · Popular</p>
+          <h2 class="display text-3xl mt-3">$12 <span class="text-base font-normal">/ user / month</span></h2>
+          <p class="mt-3 min-h-[48px] text-sm leading-relaxed text-[#555]">For teams that need more visibility and coordination.</p>
+          <a href="./contact.html#demo" class="mt-6 rounded-full bg-plum px-4 py-3 text-center text-white">Try the team plan</a>
+          <ul class="mt-7 space-y-3 text-sm">
+            <li>Everything in Starter</li>
+            <li>Project timelines and reporting</li>
+            <li>More automations and integrations</li>
+          </ul>
+        </article>
+
+        <article class="rounded-[28px] border border-[#e9e6f2] p-6 xs:p-8 flex flex-col">
+          <p class="text-sm font-semibold text-plum">Business</p>
+          <h2 class="display text-3xl mt-3">Custom</h2>
+          <p class="mt-3 min-h-[48px] text-sm leading-relaxed text-[#555]">For organizations with advanced needs and support.</p>
+          <a href="./contact.html#demo" class="mt-6 rounded-full border border-plum px-4 py-3 text-center text-plum">Talk to our team</a>
+          <ul class="mt-7 space-y-3 text-sm">
+            <li>Everything in Team</li>
+            <li>Advanced access controls</li>
+            <li>Dedicated onboarding options</li>
+          </ul>
+        </article>
+      </div>
+      <p class="mt-6 text-center text-xs text-[#666]">Pricing shown is sample content for this template and should be updated before publishing.</p>
+    </section>
+
+    <section class="bg-[#f7f6fc]">
+      <div class="max-w-[1000px] mx-auto px-4 xs:px-6 py-14 xs:py-16">
+        <h2 class="display h-sec text-center">Common questions</h2>
+        <div class="mt-8 grid grid-cols-1 xs:grid-cols-2 gap-4">
+          <article class="rounded-2xl bg-white p-6"><h3 class="font-semibold">Can I change plans later?</h3><p class="mt-2 text-sm leading-relaxed text-[#555]">Choose a plan that fits today and contact the team when your needs change.</p></article>
+          <article class="rounded-2xl bg-white p-6"><h3 class="font-semibold">Is there a team trial?</h3><p class="mt-2 text-sm leading-relaxed text-[#555]">Contact us to discuss a guided walkthrough for your team.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="px-4 py-16 text-center">
+      <h2 class="display h-sec">Not sure which plan is right?</h2>
+      <a href="./contact.html#demo" class="inline-block mt-6 rounded-full bg-plum px-5 py-3 text-white">Talk to Worksy</a>
+    </section>
+  </main>
+
+  <footer class="bg-charcoal text-white">
+    <div class="max-w-[1200px] mx-auto px-4 xs:px-6 py-10">
+      <div class="flex flex-col xs:flex-row justify-between gap-8">
+        <div><a href="./index%20(1).html#top" class="display text-2xl">Worksy</a><p class="mt-3 max-w-sm text-sm leading-relaxed text-white/70">One place for every task, project, and goal.</p></div>
+        <nav class="flex flex-wrap gap-x-6 gap-y-3 text-sm"><a href="./index%20(1).html#top">Home</a><a href="./features.html">Features</a><a href="./pricing.html">Pricing</a><a href="./case-studies.html">Case Studies</a><a href="./blog.html">Blog</a><a href="./integrations.html">Integrations</a><a href="./templates.html">Templates</a><a href="./help-center.html">Help Center</a><a href="./about.html">About</a><a href="./contact.html">Contact</a></nav>
+      </div>
+      <p class="mt-8 border-t border-white/15 pt-5 text-xs text-white/60">© 2035 Worksy. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
