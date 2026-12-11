@@ -355,3 +355,56 @@ main > section:nth-child(3n):not(:first-child) {
   line-height: 22px;
   margin: -3px auto;
 }
+
+@media (min-width: 1280px) {
+  header nav:not(#mobile-menu):not(.absolute) {
+    gap: 1.25rem;
+  }
+}
+
+@media (min-width: 1024px) and (max-width: 1279px) {
+  header nav:not(#mobile-menu):not(.absolute) {
+    gap: 1rem;
+  }
+
+  .nav-link {
+    font-size: 14px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  header nav:not(#mobile-menu):not(.absolute) {
+    gap: 0.5rem;
+  }
+
+  .nav-link {
+    font-size: 12px;
+  }
+
+  .grid[class~="xs:grid-cols-3"] {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  .h-hero {
+    font-size: clamp(32px, 8vw, 40px);
+  }
+
+  .h-sec {
+    font-size: clamp(26px, 7vw, 34px);
+  }
+
+  header > div {
+    gap: 0.5rem;
+  }
+
+  header img {
+    width: 80px;
+    height: auto;
+  }
+
+  .logo-item {
+    margin-inline: 24px;
+  }
+}
